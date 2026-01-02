@@ -1,4 +1,4 @@
-# ASCII_Live
+# ASCII_Live!
 
 > **"Why watch videos in crisp 4K when the *`Terminal`* exists?"**
 
